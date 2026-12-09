@@ -20,6 +20,9 @@
 
 ## 安装（约 2 分钟）
 
+> CLI 方式：`dsh plugin --profile web add dsh-hot-routes`（或从 GitHub：`dsh plugin --profile web add github:q2560080107/dsh-hot-routes`），然后重启一次 Harness。
+
+
 1. 打开 Harness → 插件界面 → 点「添加插件」；
 2. 输入本 zip 解压后的目录（或 zip 文件本身）的**绝对路径**，
    例如：`C:\Users\你的用户名\Downloads\dsh-hot-routes`

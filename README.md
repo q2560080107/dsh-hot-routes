@@ -2,6 +2,33 @@
 
 > 开源许可：MIT ｜ 支持平台：Windows / macOS / Linux ｜ 中文安装指南：[INSTALL.md](./INSTALL.md)
 
+## 安装（CLI）
+
+```bash
+# 从 npm 安装（推荐，可在 DSH 插件中心一键更新）
+dsh plugin --profile web add dsh-hot-routes
+
+# 或从 GitHub 源码安装
+dsh plugin --profile web add github:q2560080107/dsh-hot-routes
+```
+
+安装后**重启一次 Harness**（菜单「重启应用与 Host」）加载插件；之后模型设置的改动全部热生效。
+
+## 收录声明
+
+本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。
+
+## 能力分类
+
+**模型与推理**（Model & Reasoning）——子智能体模型路由的会话级热刷新。
+
+## 兼容性
+
+- DeepSeek Harness 桌面版（DSH 0.2.2 系列）
+- 平台：Windows / macOS / Linux（纯 JavaScript，无原生依赖）
+- 许可：MIT
+
+
 ## TL;DR (English)
 
 A DeepSeek Harness bundle plugin: after you save the subagent model selection
