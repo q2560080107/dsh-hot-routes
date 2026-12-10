@@ -1,5 +1,13 @@
 # Changelog / 更新日志
 
+## 1.1.1
+
+- 状态文件迁出包目录：默认写到 `~/.dsh/hot-routes/state.json`（可用环境变量 `DSH_HOT_ROUTES_STATE_DIR` 覆盖），
+  旧位置自动迁移，npm 更新不再重置 catalogVersion。
+- 新增在线更新检查：启动时异步查询 npm registry 最新版本，结果写入状态（`latestVersion` / `updateAvailable` / `lastUpdateCheckAt`），离线或未发布只记一行日志。
+- 测试新增 5 项（S1/S2/U1/U2/U3），合计 21 项全部通过。
+
+
 ## 1.1.0
 
 - 新增模型可调用的工具 `resolve_subagent_route`：把模型显示名/模糊描述解析成会话允许列表里的精确 `(provider, model)`。

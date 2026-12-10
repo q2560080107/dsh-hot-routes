@@ -39,6 +39,13 @@ dsh plugin --profile web add github:q2560080107/dsh-hot-routes
 模型容易把方括号内容当成 provider id，构造出 `{ provider: "GPT" }` 这类不存在的路由，
 被框架的 Session 授权校验拒绝（`LLM provider "GPT" is not allowed for this Session`）。
 
+## 状态文件与在线更新检查
+
+- 状态文件默认位于 `~/.dsh/hot-routes/state.json`（跨 npm 更新稳定），可用环境变量 `DSH_HOT_ROUTES_STATE_DIR` 指定目录；
+  从旧位置（插件包内 `state/dsh-hot-routes.json`）首次启动时自动迁移。
+- 启动时异步查询 npm registry 最新版本：有新版本则记录 `updateAvailable: true` 并写日志，
+  离线/包未发布时只记录 `update-check-skipped`，不影响插件运行。
+
 ## 能力分类
 
 **模型与推理**（Model & Reasoning）——子智能体模型路由的会话级热刷新。
