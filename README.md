@@ -46,6 +46,12 @@ dsh plugin --profile web add github:q2560080107/dsh-hot-routes
 - 启动时异步查询 npm registry 最新版本：有新版本则记录 `updateAvailable: true` 并写日志，
   离线/包未发布时只记录 `update-check-skipped`，不影响插件运行。
 
+## 截图（Screenshots）
+
+截图待补充，计划包含 4 张：插件管理器卡片、子智能体设置页、热刷新生效演示、`resolve_subagent_route` 解析结果。
+
+截图规范与隐私注意事项见 [docs/screenshots/README.md](./docs/screenshots/README.md)。
+
 ## 能力分类
 
 **模型与推理**（Model & Reasoning）——子智能体模型路由的会话级热刷新。
