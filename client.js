@@ -1,6 +1,6 @@
 window.__ModuleLoader__.load({id:`dsh-hot-routes`,factory:require=>{var module={exports:{}};var exports=module.exports;
 /** 「Agent 路由热刷新器」浏览器半区：插件启动后在 GUI 右下角弹一次提示（按版本去重）。 */
-const VERSION='1.0.4';
+const VERSION='1.1.0';
 const KEY='dsh-hot-routes:notified-version';
 function toast(text){
   try{

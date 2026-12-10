@@ -18,6 +18,27 @@ dsh plugin --profile web add github:q2560080107/dsh-hot-routes
 
 本项目授权 [DSH Plugin](https://dsh-plugin.org/) 收录本仓库，并在该站展示插件信息。
 
+## 路由解析工具（resolve_subagent_route）
+
+模型在委派子智能体前可以先调用：
+
+```json
+{ "query": "GPT" }
+```
+
+返回会话允许列表里的精确路由，例如：
+
+```
+解析到 1 条路由（共 5 条已保存）：
+1. provider: "bd"  model: "[GPT]-gpt-6.2-astra"  （精确 provider（该 provider 下的模型））
+
+用法：subagent({ provider: "bd", model: "[GPT]-gpt-6.2-astra" })
+```
+
+解决的真实问题：`list_subagent_models` 输出的模型 id 带显示名前缀（`[GPT]`、`[GG]`、`[gm]`），
+模型容易把方括号内容当成 provider id，构造出 `{ provider: "GPT" }` 这类不存在的路由，
+被框架的 Session 授权校验拒绝（`LLM provider "GPT" is not allowed for this Session`）。
+
 ## 能力分类
 
 **模型与推理**（Model & Reasoning）——子智能体模型路由的会话级热刷新。

@@ -1,6 +1,6 @@
 {
   "meta": {
     "title": "Agent Route Hot Refresher",
-    "description": "Hot-refreshes the allowed child-agent model routes of every running Session when the subagent model selection is saved — no Harness restart, no new Session. Restart Harness once after installing (menu: Restart App and Host) to load the plugin; after that, model-setting changes hot-apply forever."
+    "description": "Hot-refreshes the allowed child-agent model routes of every running Session when the subagent model selection is saved — no Harness restart, no new Session. Restart Harness once after installing (menu: Restart App and Host) to load the plugin; after that, model-setting changes hot-apply forever. Also ships the resolve_subagent_route tool that maps display names to exact provider/model routes."
   }
 }
